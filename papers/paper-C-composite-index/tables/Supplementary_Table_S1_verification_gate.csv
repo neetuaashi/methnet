@@ -1,0 +1,10 @@
+quantity,rebuilt,expected,tolerance,match
+n_samples,763.000,763,0,MATCH
+n_probes,321174.000,321174,0,MATCH
+clock_probes_matched,270.000,270,5,MATCH
+ESSI_v2_mean,48.972,48.97,1.5,MATCH
+ESSI_v2_sd,10.374,10.37,1.5,MATCH
+H_ESSI_v2,311.856,311.86,25,MATCH
+H_CancerScore,414.556,414.56,35,MATCH
+H_Instability,6.105,6.08,6,MATCH
+DNAmAge_clipped_mean,9.275,9.28,1.5,MATCH

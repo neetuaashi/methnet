@@ -1,0 +1,12 @@
+Layer,Test,Statistic,Value,n,Interpretation
+A  Variance enrichment,"high-|dB| vs low-|dB| DMB probes, TCGA-wide methylation variance",ratio of group medians,1.359,"27,349 high / 78,102 low",Elevated variance in high-|dB| probes
+,,ratio of group means,1.301,same,Reported because the two summaries differ; state which is cited
+,,"Mann-Whitney U, one-sided",p < 1e-300,"105,451",Highly significant
+,high-|dB| vs MATCHED non-DMB background (beta),fold [95% CI],"1.143 [1.137, 1.149]","1,000 resamples",PRIMARY. Survives matching on mean beta and CpG-island context
+,high-|dB| vs MATCHED non-DMB background (M-value),fold [95% CI],"1.178 [1.170, 1.186]","1,000 resamples",PRIMARY. Variance-stabilised scale; matching alters the estimate by ~0.1%
+,confound direction,|mean beta - 0.5|,high 0.069 vs low 0.019,-,"High-|dB| probes lie FURTHER from 0.5, so arithmetic predicts LOWER variance; observed is higher"
+B  CT-instability replication,chromatin-territory z-score vs TCGA variance,Spearman r,0.013,"105,451",NEGLIGIBLE effect size despite significance
+,,p,4.1e-05,"105,451",Significant only because n is large; r must be reported alongside p
+C  Direction concordance,opposite-signed MethNet and TCGA deltas,concordance,40.8%,"105,451",BELOW chance. The a priori anti-correlation hypothesis is NOT supported
+,"(-predicted dB, TCGA dB)",Spearman r,+0.248,"105,451","POSITIVE, i.e. the opposite sign from the hypothesis. A real, moderate, same-direction effect"
+,,p,~0,"105,451",Highly significant

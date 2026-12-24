@@ -1,0 +1,6 @@
+Class,n genes
+low_differential (|Δβ| < 0.05),65
+bivalent_or_low_diff (0.05 ≤ |Δβ| < 0.10),24
+moderately_differential (0.10 ≤ |Δβ| < 0.20),18
+CpG_active_in_IMR90,11
+no_data,2

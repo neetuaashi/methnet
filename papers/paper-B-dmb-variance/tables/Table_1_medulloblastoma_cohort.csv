@@ -1,0 +1,15 @@
+Metric,Value
+Samples analysed,"763 (GSE85212, Cavalli et al. 2017)"
+Molecular subgroup — Group4,326
+Molecular subgroup — SHH,223
+Molecular subgroup — Group3,144
+Molecular subgroup — WNT,70
+"DNAmAge, raw (mean ± SD; range)",9.33 ± 10.11 yr; 0.12–69.32 yr
+"DNAmAge, 1st–99th pct. clipped (mean ± SD; range)",9.28 ± 9.84 yr; 0.60–49.97 yr (16 samples clipped)
+"Age-accelerated samples (>mean+2SD, i.e. >29.0 yr)",42 / 763 (5.5%)
+"HDAC_Proxy, per-sample (mean ± SD)",0.4087 ± 0.0383
+Roadmap 25-state HDAC context baseline (E070/E071/E081 mean),0.7907 (79.1% of brain genome)
+HDAC deviation (tumour vs normal-brain baseline),−0.382 (tumours globally hypomethylated)
+"CancerScore, mean (range)","−0.1485 (−0.598 to 0.299) — exploratory, low probe coverage (see Methods §1.3)"
+"DNA Damage Index, range",0.365–0.656
+"Epigenetic (chromatin) instability, mean ± SD","0.5007 ± 0.0349 (rank-composite, unitless)"

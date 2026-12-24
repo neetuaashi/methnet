@@ -1,0 +1,9 @@
+Cohort,Cancer type,Fold enrichment,Mann-Whitney p
+GSE54503,Hepatocellular carcinoma,1.690×,5.9×10⁻¹⁴²
+Lung meta-analysis,Lung (GSE39279+GSE56044 combined),1.351×,5.7×10⁻¹⁴⁸
+GSE48684,Colorectal progression series,1.550×,4.0×10⁻⁴⁶
+GSE75067,Breast cancer,1.491×,9.2×10⁻⁹⁹
+GSE56044,"Lung cancer, multi-histology",1.407×,1.3×10⁻⁸⁹
+GSE39279,Lung adenocarcinoma,1.352×,2.8×10⁻⁹¹
+GSE36278,Glioblastoma,1.336×,6.7×10⁻⁴⁴
+GSE101764,Colorectal cancer,1.313×,2.4×10⁻⁶¹

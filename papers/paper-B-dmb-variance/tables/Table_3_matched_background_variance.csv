@@ -1,0 +1,21 @@
+Cohort / stratum,n samples,Scale,Fold,95% CI low,95% CI high,Comparator,Note
+TCGA pan-cancer,"9,854",beta,1.1429,1.1365,1.1489,matched non-DMB,PRIMARY
+TCGA pan-cancer,"9,854",M-value,1.1777,1.1696,1.1856,matched non-DMB,PRIMARY
+Medulloblastoma,763,beta,1.2723,1.2583,1.2869,matched non-DMB,PRIMARY
+Medulloblastoma,763,M-value,1.2984,1.2811,1.3158,matched non-DMB,PRIMARY
+"TCGA, Island","9,854",beta,1.0751,1.0599,1.0927,matched non-DMB,
+"TCGA, Shore","9,854",beta,1.1440,1.1279,1.1609,matched non-DMB,
+"TCGA, Shelf","9,854",beta,1.2576,1.2297,1.2866,matched non-DMB,
+"TCGA, OpenSea","9,854",beta,1.1509,1.1443,1.1580,matched non-DMB,
+"TCGA, Island","9,854",M-value,1.1069,,,matched non-DMB,
+"TCGA, Shore","9,854",M-value,1.1799,,,matched non-DMB,
+"TCGA, Shelf","9,854",M-value,1.3074,,,matched non-DMB,
+"TCGA, OpenSea","9,854",M-value,1.1902,,,matched non-DMB,
+"MB, WNT",70,beta,1.4668,,,low-|dB| within subgroup,unmatched
+"MB, Group3",144,beta,1.3703,,,low-|dB| within subgroup,unmatched
+"MB, SHH",223,beta,1.2427,,,low-|dB| within subgroup,unmatched
+"MB, Group4",326,beta,1.2329,,,low-|dB| within subgroup,unmatched
+"MB, WNT",70,M-value,1.4036,,,low-|dB| within subgroup,unmatched
+"MB, Group3",144,M-value,1.3512,,,low-|dB| within subgroup,unmatched
+"MB, SHH",223,M-value,1.2196,,,low-|dB| within subgroup,unmatched
+"MB, Group4",326,M-value,1.2346,,,low-|dB| within subgroup,unmatched

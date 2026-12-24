@@ -1,0 +1,12 @@
+Comparison,Query n,Reference n,Hits,% overlap,p-value,Sig.
+DMB vs TAD boundaries,"140,988","6,260","41,739",29.6%,<0.0001,Yes
+CT instability vs diff. loops,"536,413","2,825","14,579",2.7%,1.000,No
+CT instability vs PFA-specific TULIPs,"536,413",175,"44,551",8.3%,<0.0001,Yes
+CT instability vs pan-tumour TULIPs,"536,413",190,"54,044",10.1%,<0.0001,Yes
+CT instability vs tumour-specific TULIPs,"536,413",164,"42,208",7.9%,<0.0001,Yes
+lncRNA vs PFA-specific TULIPs,21,175,5,23.8%,0.092,No
+lncRNA vs pan-tumour TULIPs,21,190,8,38.1%,0.010,Yes
+lncRNA vs tumour-specific TULIPs,21,164,5,23.8%,0.092,No
+lncRNA vs TAD boundaries (all calls),21,"6,260",3,14.3%,0.303,No
+lncRNA vs diff. loops (HiCCUPS),21,"2,825",13,61.9%,<0.001,Yes
+lncRNA vs TAD boundaries (insulation minima),21,"6,260",9,42.9%,0.004,Yes
