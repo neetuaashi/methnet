@@ -1,0 +1,13 @@
+Arm,r_chr1,r_chr19,r_chr21,mean_r,between_chromosome_sd,What it tests
+full,0.8689,0.8877,0.8229,0.85983,0.033308,published configuration
+no architecture branch,0.8698,0.8882,0.8239,0.860653,0.033121,contribution of architecture
+architecture alone,0.1175,0.0024,-0.0741,0.015263,0.096429,what architecture achieves unaided
+local methylation alone,0.8698,0.8883,0.8238,0.86064,0.033199,the baseline architecture must beat
+no CNN branch,0.836,0.8347,0.7687,0.813108,0.038496,local convolution contribution
+no graph-convolution branch,0.8264,0.8554,0.7755,0.81911,0.040451,graph smoothing contribution
+no positional encoding,0.8697,0.8876,0.8231,0.860129,0.033268,positional term contribution
+compartment only,0.8696,0.8869,0.823,0.859801,0.033053,A/B eigenvector alone
+insulation + boundary only,0.8694,0.8872,0.8242,0.860281,0.032455,domain structure alone
+contact-weighted methylation only,0.8698,0.8867,0.8224,0.859621,0.033288,least architectural of the three
+compartment + insulation only,0.869,0.8867,0.8235,0.859772,0.032599,cleanest architecture-only test
+no local methylation branch,0.1185,0.0013,-0.0654,0.018171,0.093093,what remains without the 21 bp window

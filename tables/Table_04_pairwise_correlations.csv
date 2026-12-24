@@ -1,0 +1,7 @@
+Axis A,Axis B,Method,r,p
+DNA Damage Index,HDAC_Proxy,Pearson,0.129,3.55 × 10⁻⁴
+DNA Damage Index,Global methylation,Pearson,0.207,8.51 × 10⁻⁹
+DNA Damage Index,Onco/TSG balance (OncoScore − TSGScore),Pearson,0.018,0.618
+HDAC_Proxy,CancerScore (norm.),Spearman,−0.235,5.37 × 10⁻¹¹
+DNAmAge,CancerScore (norm.),Spearman,0.267,6.63 × 10⁻¹⁴
+DNAmAge,Epigenetic instability,Spearman,−0.029,0.431 (n.s.)

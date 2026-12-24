@@ -1,0 +1,17 @@
+scale,statistic,fold,matches_published
+beta,ratio of means (used above),1.3010818389696632,False
+beta,ratio of medians,1.3585594238284529,True
+beta,ratio of 10% trimmed means,1.3451309010731587,False
+beta,ratio of 5% trimmed means,1.332981281159083,False
+beta,ratio of geometric means,1.7624805588189005,False
+beta,ratio of SDs (not variances),1.1406497442114574,False
+beta,ratio of 75th percentiles,1.1928228044391507,False
+beta,"ratio of means, ddof=0 rescaled",1.3010818389696635,False
+M,ratio of means (used above),1.178810575685966,False
+M,ratio of medians,1.277141548864292,False
+M,ratio of 10% trimmed means,1.2250245545201248,False
+M,ratio of 5% trimmed means,1.207713396449555,False
+M,ratio of geometric means,1.3555569470648137,False
+M,ratio of SDs (not variances),1.0857304341713765,False
+M,ratio of 75th percentiles,1.1147377738107929,False
+M,"ratio of means, ddof=0 rescaled",1.178810575685966,False

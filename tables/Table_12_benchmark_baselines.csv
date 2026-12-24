@@ -1,0 +1,10 @@
+Method,Held-out r,Spearman,R2,MAE,Cost,Note
+"Gradient boosting, tuned",0.889496,0.883696,0.790162,0.087534,92 s CPU,matched hyperparameter budget
+"Gradient boosting, default",0.884769,0.879447,0.781517,0.090871,31 s CPU,scikit-learn defaults
+"MethNet (60 epochs, early stop)",0.883416,,,,~15 min GPU,"the model under test; seeds 0.8910/0.8800/0.8792, SD 0.0054"
+"Inverse-distance weighted",0.847974,0.820907,0.715349,0.118632,0.3 s,no learning
+"Nearest visible CpG",0.826502,0.810052,0.666176,0.096632,0.4 s,copy the nearest neighbour
+"Ridge, window + architecture",0.808606,0.787454,0.647059,0.141995,0.6 s CPU,delta = +0.0007
+"Ridge, window only",0.807941,0.786471,0.647574,0.141646,3.8 s CPU,linear on the same window
+"Window mean (visible)",0.798899,0.761018,0.636026,0.138440,0.3 s,no learning
+"Global mean",,,-0.153525,0.253027,0.0 s,the floor; constant prediction
